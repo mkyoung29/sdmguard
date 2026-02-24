@@ -16,7 +16,7 @@
 
 ## 템플릿 + 예시
 
-### 🔧 트러블슈팅
+### 1. 트러블슈팅
 
 **템플릿**
 ```markdown
@@ -66,7 +66,7 @@ nvcc --version  → Cuda compilation tools, release 12.9
 
 ---
 
-### 📖 개념 정리
+### 2. 개념 정리
 
 **템플릿**
 ```markdown
@@ -112,7 +112,7 @@ nvcc --version  → Cuda compilation tools, release 12.9
 
 ---
 
-### 🏗 구현 기록
+### 3. 구현 기록
 
 **템플릿**
 ```markdown
