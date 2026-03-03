@@ -62,6 +62,9 @@ logs/
 Thumbs.db
 desktop.ini
 
+### My Docs ###
+mydocs/
+
 ### Environment ###
 .env
 .env.*
