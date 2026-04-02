@@ -268,7 +268,8 @@ class SdmChatService:
     @staticmethod
     def _build_preference_prompt(preferences: dict) -> str:
         lines = ["[커플 취향 정보]"]
-        for role_key, label in [("groom", "신랑"), ("bride", "신부")]:
+        lines.append("※ 신랑=남자친구=남편, 신부=여자친구=아내 입니다.")
+        for role_key, label in [("groom", "신랑(남자친구)"), ("bride", "신부(여자친구)")]:
             prefs = preferences.get(role_key)
             if not prefs:
                 continue
@@ -285,9 +286,10 @@ class SdmChatService:
                 parts.append(f"웨딩홀 스타일: {prefs['hall_style']}")
             if parts:
                 lines.append(f"[{label}] " + " / ".join(parts))
-        if len(lines) == 1:
+        if len(lines) == 2:
             return ""
         lines.append("")
+        lines.append("'여자친구 취향', '남자친구 취향', '상대방 취향'을 물으면 위 정보에서 해당하는 쪽을 답하세요.")
         lines.append("업체를 추천할 때 위 취향 정보를 참고하여 각 업체가 왜 이 커플에게 적합한지 한 줄 이유를 추가하세요.")
         return "\n".join(lines)
 
